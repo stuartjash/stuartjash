@@ -15,6 +15,7 @@ Find me around the web 🌎:
   * Open Source Projects 🤓
     * [Aftermath](https://github.com/stuartjash/aftermath) 💥
   * Tutorial ⌨️
+    * [From CFP Outline to Talk Structure at WeTalks 2026](https://youtu.be/_TDymS7rDks?si=JOQwFrXOJsL51yyd)
     * [Keynope to Keydope: Keynote Tutorial Part 1 at WeTalks 2025](https://www.youtube.com/watch?v=8HVJ0kPYEsk)
   * Speaking 🗣
     * [BlueNoroff’s Clues: Investigating a DPRK Intrusion at Objective by the Sea 2025](https://www.youtube.com/watch?v=_udIKceip34&list=PLliknDIoYszveXp7vp2RuL5wa-MaxkCzc&index=19)
