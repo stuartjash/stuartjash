@@ -18,6 +18,7 @@ Find me around the web 🌎:
     * [From CFP Outline to Talk Structure at WeTalks 2026](https://youtu.be/_TDymS7rDks?si=JOQwFrXOJsL51yyd)
     * [Keynope to Keydope: Keynote Tutorial Part 1 at WeTalks 2025](https://www.youtube.com/watch?v=8HVJ0kPYEsk)
   * Speaking 🗣
+    * [Working on My DADBOD: Open-Source Infostealer Detection](https://youtu.be/9-421audoVU?si=Hg9mmDQsy5Z92GZB)
     * [BlueNoroff’s Clues: Investigating a DPRK Intrusion at Objective by the Sea 2025](https://www.youtube.com/watch?v=_udIKceip34&list=PLliknDIoYszveXp7vp2RuL5wa-MaxkCzc&index=19)
     * [Working On My Slide Hustle: Storytelling with a Slide Deck at WeTalks 2025](https://youtu.be/CuLMtEzyQiA?si=oDLSjU3jTv42Yz1J&t=1390)
     * [Say Hello to Mac Malware at Huntress's Tradecraft Tuesday 2025](https://www.youtube.com/watch?v=eaPXh2HD8vc&list=PLCEYktOUOsrut0iW5jQcScsaNXz1fD4lp&index=1)
